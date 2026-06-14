@@ -1131,7 +1131,8 @@ app.post(
 
 
 
-const PORT = 5050;
+const PORT =
+  process.env.PORT || 5050;
 
 app.listen(PORT, () => {
 
