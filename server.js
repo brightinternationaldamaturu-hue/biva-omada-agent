@@ -35,6 +35,19 @@ let refreshToken = "";
 
 
 
+app.get("/", (req, res) => {
+
+  res.json({
+
+    success: true,
+
+    service: "BIVA Omada Agent",
+
+    status: "online"
+
+  });
+
+});
 
 
 
